@@ -5,6 +5,28 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?logo=typescript&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38bdf8?logo=tailwindcss&logoColor=white)
 
+**English** · [Español](#español)
+
+## English
+
+Online store for **Manhattan**, a women's clothing shop in Cañada de Gómez (Santa Fe, Argentina) with two branches that currently sells through Instagram and WhatsApp.
+
+The goal is to show how its own store would work: catalog with filters, stock per branch, cart and a checkout with store pickup or home delivery. It is a working demo; products and prices are sample data.
+
+**Main features**
+- Catalog filters by category, price, size, color and brand, with debounced search and sorting; the state lives in the URL.
+- Product page with zoom gallery, color and size selection, size guide and availability in each branch.
+- Cart with free-shipping progress bar and a three-step checkout (customer details, delivery, payment method).
+- Branches page and favorites list.
+
+**Tech stack:** Next.js 15 (App Router), React 19, TypeScript (strict), Tailwind CSS 4, Radix UI, Zustand, Framer Motion.
+
+> The complete documentation (setup, architecture and details) is in Spanish below.
+
+---
+
+## Español
+
 Tienda online para **Manhattan**, un local de ropa de mujer de Cañada de Gómez (Santa Fe) con dos sucursales que hoy vende por Instagram y WhatsApp.
 
 El objetivo es mostrar cómo funcionaría su tienda propia: catálogo con filtros, stock por sucursal, carrito y un checkout que contempla retiro en local o envío. Es una demo funcional; los productos, precios, direcciones y fotos son datos de prueba y el pago es simulado.
